@@ -15,7 +15,7 @@ See what is filling your Mac and clear it, with an interactive ring map. Free to
 - Black and light themes
 
 ## Requirements
-macOS 12.3 or later. A new Mac may be asked to install Apple's free Command Line Tools once.
+macOS 13 or later. A new Mac may be asked to install Apple's free Command Line Tools once.
 
 ## Install
 1. Download `DiskRings.dmg` from the link above.
