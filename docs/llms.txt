@@ -1,0 +1,6 @@
+# DiskRings
+> Free Mac storage cleaner and disk space analyzer for macOS, by Arpan Patel (arpanpatel1998@gmail.com).
+
+- Ring map of disk usage, including hidden files and app data
+- Finds caches, large files, duplicates and app data
+- Files stay on the Mac
