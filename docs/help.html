@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DiskRings help: app won't open on Mac</title>
+<meta name="description" content="How to open DiskRings on your Mac and allow disk access, step by step.">
+<link rel="icon" href="icon.png">
+<style>
+body{margin:0;background:#000;color:#eef1f7;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{max-width:720px;margin:auto;padding:36px 20px}
+h1{font-size:32px;line-height:1.2;letter-spacing:-.02em}a{color:#57d3bf}.mute{color:#97a2b8}
+details{border:1px solid #262626;border-radius:14px;padding:14px 18px;margin:12px 0}summary{cursor:pointer;font-weight:700}li{margin:8px 0}
+code{display:block;background:#101010;border:1px solid #262626;border-radius:9px;padding:10px 12px;user-select:all;word-break:break-all}
+</style></head><body><main>
+<p><a href="./">← DiskRings home</a></p>
+<h1>Can't open DiskRings?</h1>
+<p class="mute">Choose what you see on your Mac.</p>
+
+<details open><summary>"DiskRings Not Opened" or "Apple could not verify…"</summary>
+<p>This is expected the first time, because DiskRings is not notarised by Apple.</p>
+<ol><li>Click <b>Done</b>. Do not choose Move to Trash.</li>
+<li>Open <b>Apple menu → System Settings → Privacy &amp; Security</b>.</li>
+<li>Scroll down to <b>Security</b> and click <b>Open Anyway</b> next to DiskRings.</li>
+<li>Enter your password, then click <b>Open Anyway</b> again if asked.</li></ol>
+<p class="mute">No button? Open DiskRings once more, then return to this screen. <a href="https://support.apple.com/en-sg/102445">Apple's guide</a></p></details>
+
+<details><summary>"DiskRings is damaged and can't be opened"</summary>
+<p>Delete it and download it again from <a href="./">the official page</a>. If the message stays, and you got the app from that page, open <b>Terminal</b>, paste this line and press Return:</p>
+<code>xattr -cr /Applications/DiskRings.app</code>
+<p class="mute">This removes the download warning from DiskRings only. Never do it for apps you don't trust.</p></details>
+
+<details><summary>A "One-time setup" message appears</summary>
+<ol><li>Click <b>Install</b> and accept Apple's Command Line Tools.</li><li>Wait until it finishes.</li><li>Open DiskRings again.</li></ol></details>
+
+<details><summary>"This application can't be used on this Mac"</summary>
+<p>DiskRings needs macOS 13 or later. Check <b>Apple menu → About This Mac</b>.</p></details>
+
+<details><summary>Some folders are missing or "Needs permission"</summary>
+<ol><li>Open <b>System Settings → Privacy &amp; Security → Full Disk Access</b>.</li>
+<li>If DiskRings is listed, select it and click <b>−</b>.</li>
+<li>Click <b>+</b>, choose DiskRings in Applications and switch it on.</li>
+<li>Quit DiskRings and open it again.</li></ol></details>
+
+<details><summary>Something else</summary>
+<p>Restart your Mac and try again. If it still fails, email <a href="mailto:arpanpatel1998@gmail.com?subject=DiskRings%20help">arpanpatel1998@gmail.com</a> with your macOS version and a screenshot.</p></details>
+<p class="mute">© 2026 Arpan Patel · Not affiliated with Apple</p>
+</main></body></html>
